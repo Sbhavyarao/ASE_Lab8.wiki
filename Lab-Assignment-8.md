@@ -32,7 +32,7 @@ The main objective of this application is to perform JWT authentication.
 1. By default, Login page will be shown.
 ![](https://github.com/Sbhavyarao/ASE_Lab8/blob/master/Screenshots/7.PNG)
 
-![](https://github.com/Sbhavyarao/ASE_Lab8/blob/master/Screenshots/8.PNG)
+  ![](https://github.com/Sbhavyarao/ASE_Lab8/blob/master/Screenshots/8.PNG)
 
 2. After login page when user clicks on login button he/she will be redirected to the home page.
 ![](https://github.com/Sbhavyarao/ASE_Lab8/blob/master/Screenshots/9.PNG)
