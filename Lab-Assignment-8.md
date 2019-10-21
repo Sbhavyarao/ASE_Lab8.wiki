@@ -14,7 +14,7 @@ The main objective of this application is to perform JWT authentication.
 3. User interface code was written in for login and home pages.
 ![](https://github.com/Sbhavyarao/ASE_Lab8/blob/master/Screenshots/1.PNG)
 
-![](https://github.com/Sbhavyarao/ASE_Lab8/blob/master/Screenshots/2.PNG)
+  ![](https://github.com/Sbhavyarao/ASE_Lab8/blob/master/Screenshots/2.PNG)
 
 4. Created login and get details methods in login and home components ts files.
 ![](https://github.com/Sbhavyarao/ASE_Lab8/blob/master/Screenshots/3.PNG)
